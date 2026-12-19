@@ -90,7 +90,7 @@ The evidence-derived draft SRS was added on `development`:
 - Message: `docs: add evidence-based draft SRS baseline`
 - Status: Draft 0.1; not yet owner-approved.
 
-The next continuation update is to be committed after this record is created.
+This continuation record is now committed on `development`; consult the branch history for its commit checkpoint.
 
 ---
 
